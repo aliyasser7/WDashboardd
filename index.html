@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1>Weather Dashboard</h1>
+            <form class="search-form">
+                <input id="search-input" type="text" placeholder="Search city...">
+                <button type="submit">Search</button>
+                <button id="location-btn" type="button">📍</button>
+            </form>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <div class="weather-section">
+                <div class="current-weather">
+                    <h2>Current Weather</h2>
+                    <div id="current-weather"></div>
+                </div>
+
+                <div class="forecast">
+                    <h2>Forecast</h2>
+                    <div id="forecast-grid"></div>
+                </div>
+            </div>
+
+            <div class="loading" hidden>
+                <div class="spinner"></div>
+                <span>Loading...</span>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
